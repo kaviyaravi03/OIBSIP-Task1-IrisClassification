@@ -1,14 +1,18 @@
-# Unemployment Rate Analysis — Task 2
+# Car Price Prediction using Machine Learning
 
-## 📄 Project Overview  
-This project analyzes unemployment rate data using Python.  
-Using the dataset provided (or downloaded from the given source), it examines patterns, trends, and insights related to unemployment over time.  
+Project:  Car Price Prediction ML Model  
+Author: Kaviya R  
+Date:28.11.2025  
 
-The goals of the project are:  
-- Load and explore the data: inspect variables, clean if necessary.  
-- Perform statistical analysis / exploratory data analysis (EDA) to understand unemployment trends.  
-- Visualize results (plots, charts) to highlight key insights.  
-- Optionally, apply data-science / machine-learning methods (if relevant).  
+---
 
-## 📂 Repository Structure  
+## 🔎 Project Overview
+
+This project aims to predict the market price of used cars based on features such as brand, mileage, horsepower, age, and other relevant attributes. The model is built using Python and Jupyter Notebook, and demonstrates data preprocessing, exploratory data analysis (EDA), feature engineering, model training and evaluation.
+
+Use-case: Estimating fair resale price for used cars, or helping buyers/sellers gauge a reasonable price.
+
+---
+
+## 📂 Repository Structure
 
